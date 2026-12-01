@@ -1,0 +1,10 @@
+# My First Python Program
+name="pragati"
+age=20
+branch="AI&DS"
+college="ADCET"
+
+print("My name is:",name)
+print("My age is:",age)
+print("My branch is:",branch)
+print("My college is:"college)
